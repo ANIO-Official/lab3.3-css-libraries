@@ -4,37 +4,38 @@ body {
     color: #111111;
     font-size: 16px;
     font-family: Figtree, Arial, Helvetica, sans-serif;
-    display: flex;
+    /*display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
+    align-items: center;*/
 }
 /*Preview Container*/
 main{
     width: 1440px;
     height: 960px;
-    display: flex;
+    /*display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: center;*/
 }
-.preview-container{
+/*
+#preview-container{
     display: flex;
     justify-content: center;
     align-items: center;    
-}
+}*/
 /*Preview Grid*/
-.preview-bg{
+#preview-bg{
     height: 522px;
     width: 384px;
     border-radius: 20px;
     background-color: hsl(0, 0%, 100%);
     border: solid 1px #111111;
-    display: flex;
+    /*display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: center;*/
     filter: drop-shadow(8px 8px black);
 }
-.preview-info{
+#preview-info{
     display: grid;
     width: 336px;
     height: 474px;
@@ -44,8 +45,8 @@ main{
         [row3-start] 4%  [row3-end]
         / auto;
         gap: 24px;
-    justify-content: center;
-    align-items: center;
+    /*justify-content: center;
+    align-items: center;*/
 }
 /*Grid Placements & Additional Styling*/
 .course-img{
