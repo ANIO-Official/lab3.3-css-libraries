@@ -9,7 +9,7 @@ body {
 }
 /*Preview Container*/
 main{
-    width: 1440px;
+    width: auto;
     height: 960px;
 }
 
@@ -18,8 +18,7 @@ main{
     height: 522px;
     width: 384px;
     border-radius: 20px;
-    background-color: hsl(0, 0%, 100%);
-    border: solid 1px #111111;
+    border-color:  #111111;
     filter: drop-shadow(8px 8px black);
 }
 #preview-info{
@@ -33,7 +32,6 @@ main{
     height: 200px;
 }
 #author{
-    display: flex;
     font-size: 14px;
 }
 /*Text Styling*/
@@ -49,7 +47,6 @@ main{
     font-size: 24px;
 }
 #course-overview{
-    color:#6B6B6B;
     font-size: 16px;
 }
 #author-pfp{
@@ -66,35 +63,35 @@ main{
         filter: drop-shadow(16px 16px black);
     }
 }
-/*Dimensions iPhone SE 100% in google dev tools inspector */
+/*Dimensions iPhone SE 100% in google dev tools inspector*/ 
 @media (max-width: 375px) {
     main{
     width: 375px;
     height: 812px;
-    margin: auto 24px;
+    /*margin: auto 24px;*/
 }
-.preview-bg{
+#preview-bg{
     height: 501px;
     width: 327px;
 }
-.preview-info{
+#preview-info{
     width: 279px;
     height: 453px;
 }
-.preview-text{
+#preview-text{
     width: 279px;
     height: 173px;
 }
-.course-img{
+#course-img{
     width: 279px;
     height: 200px;
 }
 
-.course-label{
-    width: 49px;
-    height: 18px;
+#course-label{
+    width: 73px;
+    height: 26px;
 }
-.author{
+#author{
     width: 129px;
     height: 32px;
 }
