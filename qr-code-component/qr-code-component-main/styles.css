@@ -12,52 +12,36 @@ main{
     width: 1440px;
     height: 960px;
 }
-
 #card-bg{
-    background-color: hsl(0, 0%, 100%);
-    border-radius: 20px; /*Specific*/
+    border-radius: 20px;
+    width: 320px; 
+    height: 499px;
 }
+
 /* Card*/
 #card-info{
     height: 499px;
     width: 320px; 
 }
-
+/* QR Image */
+#qr-img{
+    width:288px; 
+    height: 288px;
+}
 /* Text Styling */ 
-#card-text{
-    margin-top: 24px;
-    /*width: 288px;
+#qr-body{
+    width:inherit; 
     height: 131px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;*/
 }
 .card-title{
     width: 256px;
     height: 52px;
     color: #1F314F;
     font-size: 22px;
-    font-weight: bold;
-    text-align: center;
-    margin: 0;
 }
-.card-subtitle{
+.card-text{
     width: 256px;
     height: 63px;
     color: #68778D;
-    text-align: center;
-    margin: 0;
-    margin-top: 16px;
 }
-
-/*Dimensions iPhone SE 100% in google dev tools inspector */
-@media (max-width: 375px) {
-    main{
-    width: 375px;
-    height: 812px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-}
+/*
